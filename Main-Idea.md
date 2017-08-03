@@ -11,6 +11,5 @@ Workers, Non-Workers.
 ## Brands:
 3 brands and 3 ad formats.
 
-
 ## Enemies:
 Soda Bottles, flying from dispenser. Ad Man, carrying a sign. Dress as a Burger.
