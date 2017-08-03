@@ -1,4 +1,3 @@
-## Main Idea
 The main character is mad about ads on the street.
 You have to destroy the Ads. There could be static ads and animated ads.
 
