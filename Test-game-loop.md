@@ -29,11 +29,11 @@ Students? Anti-system?
 
 ## Building - residencies
 * Residential building spawns 6 people.
-* It can hold up to 7 ads.
+* It can hold up to 4 ads.
 
 ## Building - offices
 * People come here to work.
-* It can hold up to 10 ads.
+* It can hold up to 9 ads.
 
 ## Building - mall
 * People come here to shop.
