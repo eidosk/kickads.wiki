@@ -1,5 +1,9 @@
-var GAME_WIDTH = 240;
-var GAME_HEIGHT = 135;
-var WORLD_WIDTH = 1280;
-var WORLD_HEIGHT = 360;
-var TILE_WIDTH = 12;
+`var GAME_WIDTH = 240;`
+
+`var GAME_HEIGHT = 135;`
+
+`var WORLD_WIDTH = 1280;`
+
+`var WORLD_HEIGHT = 360;`
+
+`var TILE_WIDTH = 12;`
