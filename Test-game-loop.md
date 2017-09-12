@@ -1,7 +1,7 @@
 # Rules
 
 ## People - workers
-* 4 times of the day: commuting, working, commuting, sleeping.
+* 4 parts of a day: commuting, working, commuting, sleeping. Each part lasts 1 minute.
 * They are influenced by ads:
     * They go shopping when 100% influenced, then resume their route.
     * Their dialog depends on influence level (see [[Dialog-texts|Dialog-texts]]).
