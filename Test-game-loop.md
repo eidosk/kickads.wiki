@@ -26,6 +26,7 @@ Students? Anti-system?
 * They earn profit from the purchases of _zombie_ people.
 * Every morning, they increase the number of ads if they had profit the previous day.
 * If they didn't have profit for 2 days, they leave town.
+* A bar on the top left will indicate the profit of the 4 brands, divided into 4 colors. When the profits reach 100% the city will be full of ads, and the game will be over.
 
 ## Building - residencies
 * Residential building spawns 6 people.
