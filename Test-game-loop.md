@@ -2,14 +2,14 @@
 
 ## People - workers
 * 8 parts in a day, and 8 different sky colors:
-    1: 6-8am - Morning
-    2: 8-10am - Commuting to work
-    3: 10-12am - Working
-    4: 12-2pm - Working
-    5: 2-4pm - Working
-    6: 4-6pm - Workers going home
-    7: 6-8pm - Evening
-    8: 8-10pm - Night
+    * 6-8am - Morning
+    * 8-10am - Commuting to work
+    * 10-12am - Working
+    * 12-2pm - Working
+    * 2-4pm - Working
+    * 4-6pm - Workers going home
+    * 6-8pm - Evening
+    * 8-10pm - Night
 
 * They are influenced by ads:
     * They go shopping when 100% influenced, then resume their route.
