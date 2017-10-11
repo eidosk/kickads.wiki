@@ -20,12 +20,12 @@ Player's goal is to reduce the amount of ads in the street. This happens when co
     * 6-8pm - Evening
     * 8-10pm - Night
 
-### They are influenced by ads:
+* They are influenced by ads:
     * They go shopping when 100% influenced, then resume their route.
     * Their dialog depends on influence level (see [[Dialog-texts|Dialog-texts]]).
     * Their influence accumulates over the days. When a new day start the influence is halved. After buying a product it resets to 0%.
 
-### Player increases people awareness:
+* Player increases people awareness:
     * Players can talk to people once per commuting, to increase their awareness.
     * The higher the ad influence, the more resistant to awareness.
     * The higher the awareness, the more resistant to ad influence.
