@@ -1,3 +1,12 @@
+Player's goal is to reduce the amount of ads in the street. This happens when companies don't earn enough profit, because people stop consuming.
+
+### Key elements:
+1- Ads **influence** people to go shopping, increasing the company **profit**, which increases the **number of ads**.6- 
+2- Players can **kick** ads, to reduce their influence on people, indirectly reducing company's profit.
+3- Players can **talk** to the people, increasing their **anti-ad level**. This makes them **less vulnerable** to ad influence and, once the anti-ad level is 100%, people will become protesters.
+4- Protesters influence other people increasing their anti-ad level. Protesters can also be influenced by ads, falling back to being consumers.
+5- Employees stand in the street, increasing people's ad influence. If you kick ads near them, they will push you outside a certain distance.
+
 # Rules
 
 ## NPC: Workers
@@ -11,11 +20,12 @@
     * 6-8pm - Evening
     * 8-10pm - Night
 
-* They are influenced by ads:
+### They are influenced by ads:
     * They go shopping when 100% influenced, then resume their route.
     * Their dialog depends on influence level (see [[Dialog-texts|Dialog-texts]]).
     * Their influence accumulates over the days. When a new day start the influence is halved. After buying a product it resets to 0%.
-* Player increases people awareness:
+
+### Player increases people awareness:
     * Players can talk to people once per commuting, to increase their awareness.
     * The higher the ad influence, the more resistant to awareness.
     * The higher the awareness, the more resistant to ad influence.
