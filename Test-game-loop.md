@@ -38,9 +38,14 @@ Player's goal is to reduce the amount of ads in the street. This happens when co
 * They just walk around all day. They are more vulnerable as are always exposed to ads.
 * Players can talk to them more often? They could be tutorial-like.
 
-## NPC: Antiads (People you convinced)
+## NPC: Protesters
 * In the evening, they stand in the street protesting with signs.
 * They influence positively the NPCs that pass by.
+
+## NPC: Anti-ad society
+* They are to be found at night high in the buildings.
+* They vandalize ads, spraying graffitti over them, rendering unusable the next morning.
+* They will guide you so you become part of them.
 
 ## NPC: Employee with soda costume
 * They stand in front of the store influencing NPCs.
