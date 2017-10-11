@@ -1,6 +1,6 @@
 # Rules
 
-## People - workers
+## NPC: Workers
 * 8 parts in a day, and 8 different sky colors:
     * 6-8am - Morning
     * 8-10am - Commuting to work
@@ -24,11 +24,18 @@
     * When all residents of a building are 100% aware, that building is conquered.
     * Conquered buildings won't grow ads.
 
-## People - retired ??
+## NPC: Retired
 * They just walk around all day. They are more vulnerable as are always exposed to ads.
 * Players can talk to them more often? They could be tutorial-like.
 
-Students? Anti-system?
+## NPC: Antiads (People you convinced)
+* In the evening, they stand in the street protesting with signs.
+* They influence positively the NPCs that pass by.
+
+# NPC: Employee with soda costume
+* They stand in front of the store influencing NPCs.
+* They will be hostile to you if you kick ads from the store.
+* They chase you and push you outside the store area. 
 
 ## Brands
 * There's one brand at the beginning. A new brand appears every 2 days with a max o 4 brands.
