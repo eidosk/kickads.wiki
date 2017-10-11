@@ -32,7 +32,7 @@
 * In the evening, they stand in the street protesting with signs.
 * They influence positively the NPCs that pass by.
 
-# NPC: Employee with soda costume
+## NPC: Employee with soda costume
 * They stand in front of the store influencing NPCs.
 * They will be hostile to you if you kick ads from the store.
 * They chase you and push you outside the store area. 
